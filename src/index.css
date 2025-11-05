@@ -1,13 +1,43 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import "tailwindcss";
+
+/* index.css */
+
+.goog-te-banner-frame.skiptranslate,
+.goog-te-gadget-simple img,
+.goog-te-gadget-icon {
+  display: none !important;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  top: 0 !important;
+}
+
+#google_translate_element {
+  color: black;
+  font-size: 14px;
+}
+
+.goog-te-gadget {
+  color: transparent !important;
+}
+/* Hides Google Translate text and unwanted icons */
+.goog-te-banner-frame.skiptranslate {
+  display: none !important;
+}
+body {
+  top: 0 !important;
+}
+
+/* Hide "Select Language" text and dropdown default style */
+.goog-te-gadget {
+  color: transparent !important;
+  font-size: 0 !important;
+}
+
+/* Show dropdown only on hover with small size */
+#google_translate_element_footer select {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
 }
